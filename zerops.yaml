@@ -1,7 +1,7 @@
 zerops:
-  - setup: nodejsargo
+  - setup: a
     build:
-      base: alpine/nodejs@22
+      base: alpine/nodejs@24
       buildCommands:
         - npm install
       deployFiles:
@@ -13,7 +13,7 @@ zerops:
       cache:
         - node_modules
       run:
-        base: alpine/nodejs@22
+        base: alpine/nodejs@24
         ports:
         - port: 3000
           httpSupport: true
